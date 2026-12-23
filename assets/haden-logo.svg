@@ -1,17 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" role="img" aria-labelledby="title">
-<title id="title">HADEN Organization logo</title>
-<defs><linearGradient id="teal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#12b8b2"/><stop offset="1" stop-color="#087d9b"/></linearGradient><linearGradient id="blue" x1="0" x2="1"><stop stop-color="#073b78"/><stop offset="1" stop-color="#082e68"/></linearGradient></defs>
-<g fill="none" stroke="url(#blue)" stroke-linecap="round" stroke-linejoin="round">
-<path d="M82 244 110 160 320 28 530 160 558 244" stroke-width="28"/>
-<path d="M212 180c28 10 54 32 75 66l33 54 33-54c21-34 47-56 75-66-35 1-66 15-91 44l-17 20-17-20c-25-29-56-43-91-44Z" fill="url(#blue)" stroke="none"/>
-<path d="M320 120c-22 0-38 20-38 45s16 44 38 44 38-19 38-44-16-45-38-45Z" fill="url(#blue)" stroke="none"/>
-</g>
-<g fill="url(#teal)">
-<circle cx="184" cy="235" r="31"/><circle cx="456" cy="235" r="31"/>
-<path d="M126 262c18 8 33 9 47-1l28-34 26 35c12 16 18 34 18 55v44H128v-44c0-20-2-39-2-55Z"/>
-<path d="M514 262c-18 8-33 9-47-1l-28-34-26 35c-12 16-18 34-18 55v44h117v-44c0-20 2-39 2-55Z"/>
-</g>
-<path d="M72 391c76-74 154-88 245-40 95 50 176 46 251-41-30 70-81 113-149 130-69 17-130-8-191-36-56-25-107-27-156-13Z" fill="url(#teal)"/>
-<path d="M67 423c86-67 160-78 246-37 86 41 165 45 247-10-65 75-142 101-228 73-91-30-165-59-265-26Z" fill="url(#blue)"/>
-<text x="320" y="568" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="800" letter-spacing="3" fill="#073b78">HADEN</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1040" role="img" aria-labelledby="title desc">
+<title id="title">HADEN Organization — Official Logo</title>
+<desc id="desc">Three human figures beneath a protective shelter arch, above flowing waves, with HADEN and its bilingual identity lines.</desc>
+<defs>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12304A"/><stop offset="1" stop-color="#176B87"/></linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20A39E"/><stop offset="1" stop-color="#36C6B4"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#176B87"/><stop offset=".55" stop-color="#20A39E"/><stop offset="1" stop-color="#36C6B4"/></linearGradient>
+</defs>
+<!-- Protective shelter -->
+<path d="M105 330 C135 170 280 65 450 55 C620 65 765 170 795 330" fill="none" stroke="url(#navy)" stroke-width="38" stroke-linecap="round"/>
+<!-- Central person -->
+<circle cx="450" cy="205" r="49" fill="#12304A"/>
+<path d="M450 276 C414 276 387 305 377 350 L350 465 Q346 486 365 495 Q384 504 396 484 L425 405 L425 520 L475 520 L475 405 L504 484 Q516 504 535 495 Q554 486 550 465 L523 350 C513 305 486 276 450 276Z" fill="#12304A"/>
+<path d="M425 310 Q385 250 333 232" fill="none" stroke="#12304A" stroke-width="31" stroke-linecap="round"/>
+<path d="M475 310 Q515 250 567 232" fill="none" stroke="#12304A" stroke-width="31" stroke-linecap="round"/>
+<!-- Left and right people -->
+<circle cx="255" cy="315" r="39" fill="#20A39E"/>
+<path d="M255 365 Q218 365 202 408 L174 492 Q168 513 187 522 Q206 531 219 511 L243 453 L243 535 L288 535 L288 453 L311 511 Q324 531 343 522 Q362 513 356 492 L328 408 Q312 365 275 365Z" fill="url(#teal)"/>
+<path d="M243 397 Q207 355 166 350" fill="none" stroke="#20A39E" stroke-width="27" stroke-linecap="round"/>
+<path d="M288 397 Q324 355 365 350" fill="none" stroke="#20A39E" stroke-width="27" stroke-linecap="round"/>
+<circle cx="645" cy="315" r="39" fill="#20A39E"/>
+<path d="M645 365 Q608 365 592 408 L564 492 Q558 513 577 522 Q596 531 609 511 L633 453 L633 535 L678 535 L678 453 L701 511 Q714 531 733 522 Q752 513 746 492 L718 408 Q702 365 665 365Z" fill="url(#teal)"/>
+<path d="M633 397 Q597 355 556 350" fill="none" stroke="#20A39E" stroke-width="27" stroke-linecap="round"/>
+<path d="M678 397 Q714 355 755 350" fill="none" stroke="#20A39E" stroke-width="27" stroke-linecap="round"/>
+<!-- Flowing path / development waves -->
+<path d="M95 590 C235 485 348 500 455 552 C585 615 695 612 805 515 C755 635 665 690 553 680 C425 668 330 578 215 600 C167 609 128 627 95 650Z" fill="url(#wave)"/>
+<path d="M92 660 C230 568 350 592 462 642 C575 692 691 702 808 630 C735 744 612 780 487 744 C350 704 230 655 92 716Z" fill="url(#navy)"/>
+<text x="450" y="865" text-anchor="middle" fill="#12304A" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="800" letter-spacing="5">HADEN</text>
+<text x="450" y="930" text-anchor="middle" fill="#12304A" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600">Humanitarian Action, Development &amp; Empowerment Nexus</text>
+<text x="450" y="988" text-anchor="middle" fill="#20A39E" font-family="Arial, Tahoma, sans-serif" font-size="36" font-weight="700" direction="rtl">تكامل العمل الإنساني والتنمية والتمكين</text>
 </svg>
